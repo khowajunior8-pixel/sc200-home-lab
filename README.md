@@ -31,3 +31,5 @@ Before running any detection tests, established and documented the local Microso
 
 ```powershell
 Get-MpComputerStatus | Select AMRunningMode, RealTimeProtectionEnabled, TamperProtectionEnabled
+![Defender Baseline](./screenshots/Screenshot%202026-12-27%20131023.png)
+![EICAR Event Viewer Detection](./screenshots/Screenshot%202026-12-27%20131046.png)
